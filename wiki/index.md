@@ -2,7 +2,7 @@
 type: overview
 status: active
 created: 2026-04-21
-updated: 2026-11-21
+updated: 2026-12-02
 tags:
   - index
 ---
@@ -24,6 +24,15 @@ tags:
 - [[wiki/syntheses/README|综合页说明]] - 多来源综合分析页的定位
 
 ## 来源页
+- [[wiki/sources/2026-05-13 铁锤人 - AI Agent 是如何记住东西|Agent 是如何记住东西]] - 记忆分类、抽取与检索，OpenClaw 和 EverOS 案例及版本边界
+- [[wiki/sources/2026-11-11 码良 - Agent 幻觉怎么减少|Agent 幻觉怎么减少]] - 五类错误、依据和固定流程、工具层门禁与拒答评估
+- [[wiki/sources/2026-05-11 Mr Panda - 如何培养自己的批判性思维|如何培养自己的批判性思维]] - 前提、证据、逻辑和替代解释，附练习与 AI 辅助方法
+- [[wiki/sources/2026-04-19 Mr Panda - AI 时代如何成为顶级程序员|AI 时代如何成为顶级程序员]] - 判断力、AI 杠杆、工程品味及五项练习，标注观点与实证边界
+- [[wiki/sources/2026-06-12 歸藏 - 做了些爆款 Skills 以后，我对 Skills 的看法|歸藏的 Skill 实践复盘]] - 25 页导读，包含设计与硬件案例、触发评测、失败经验、分发及维护
+- [[wiki/sources/2026-11-29 Vineer - 五页读懂 AI 工程|五页读懂 AI 工程]] - 从词元、检索与工具循环到评估、微调和推理，用指标口径问答练习逐层排错
+- [[wiki/sources/2026-11-03 Addy Osmani - 当智能体承担工作时如何保持批判性思考|当智能体承担工作时，如何保持批判性思考？]] - 三种委托状态、六个自检问题、验证边界与数仓场景应用推演
+- [[wiki/sources/2026-02-17 Dan Koe - HUMAN 3.0 个人发展地图|Dan Koe 的 HUMAN 3.0 个人发展地图]] - 14 页导读、离群者评分示例与跨领域复盘
+- [[wiki/sources/2026-10-26 Addy Osmani - Claude Code 团队如何做代码评审|Claude Code 团队如何做代码评审]] - 从 PR 前验证到发布回退，含人工审批分级、事故评测集和复审收敛案例
 - [[wiki/sources/2026-11-21 Claude 记忆官方文档整理|2026-11-21 Claude 记忆官方文档整理]] - 区分产品记忆、编码协作记忆与平台存储，补充读写权限、版本审计和污染风险
 - [[wiki/sources/1986 Brooks - No Silver Bullet|1986 Brooks - No Silver Bullet]] - Fred Brooks 关于软件工程没有“银弹”、本质复杂度与偶然复杂度的经典文章
 - [[wiki/sources/2023-06-23 Lilian Weng - LLM Powered Autonomous Agents|2023-06-23 Lilian Weng - LLM Powered Autonomous Agents]] - 关于 LLM agent 基础架构的经典综述，拆解 planning、memory 和 tool use 三大组件
@@ -48,6 +57,10 @@ tags:
 - [[wiki/sources/2026-08-13 Karpathy - nanochat|2026-08-13 Karpathy - nanochat]] - 端到端 LLM 实验 harness，覆盖 tokenizer、预训练、SFT、评测、推理与可选 RL
 
 ## 概念页
+- [[wiki/concepts/智能体记忆|智能体记忆]] - 情景、语义与程序性记忆，以及写入、更新、召回与治理
+- [[wiki/concepts/批判性思维|批判性思维]] - 一套可复盘的判断步骤，以及 AI 协作中的应用
+- [[wiki/concepts/智能体技能（Agent Skill）|智能体技能（Agent Skill）]] - 能力包的分工、按需加载、触发评测、交付验收与维护
+- [[wiki/concepts/HUMAN 3.0 个人发展模型|HUMAN 3.0 个人发展模型]] - 四象限、三层级、三阶段、三种特质，以及通道、假性转变与原型等中英定义
 - [[wiki/concepts/LLM Wiki|LLM Wiki]] - 用 LLM 持续维护、而非每次临时检索的知识库模式
 - [[wiki/concepts/个人知识库|个人知识库]] - 面向个人成长、项目与长期主题研究的知识组织方式
 - [[wiki/concepts/构建高效智能体|构建高效智能体（Building Effective Agents）]] - 强调最小必要复杂度、工具设计和环境反馈的智能体方法论
@@ -61,6 +74,7 @@ tags:
 - [[wiki/concepts/测试时计算|测试时计算（test-time compute）]] - 解释模型和 agent 如何在推理时通过更多计算、搜索、验证和修正提升能力
 
 ## 实体页
+- [[wiki/entities/歸藏|歸藏]] - 从真实设计与内容任务沉淀 Agent Skill 的创作者
 - [[wiki/entities/Andrej Karpathy|Andrej Karpathy]] - 提出该模式的研究者与工程师
 - [[wiki/entities/Fred Brooks|Fred Brooks]] - 《The Mythical Man-Month》作者，软件工程“没有银弹”思想的提出者
 - [[wiki/entities/张一鸣|张一鸣]] - 作为人物研究对象建立的长期观察页
@@ -71,7 +85,7 @@ tags:
 ## 综合页
 - [[wiki/syntheses/数仓 AI 工程每日实战|数仓 AI 工程每日实战]] - 每日 15 分钟，从字段变化检查逐步学习 Skill、MCP 与 Agent；第 01–25 练已布置，待反馈
 - [[wiki/syntheses/agent 工程地图|agent 工程地图（agent engineering map）]] - 把当前知识库里的 agent 相关文章整理成 9 层结构地图
-- [[wiki/syntheses/企业数仓 Text-to-SQL Agent 落地清单|企业数仓 Text-to-SQL Agent 落地清单]] - 面向数仓场景的短清单，聚焦现在就该做的基础建设
+- [[wiki/syntheses/企业数仓 Text-to-SQL Agent 落地清单|企业数仓 Text-to-SQL Agent 落地清单]] - 数仓基础建设、分层评估、SQL 草稿 Skill 的触发与交付案例
 - [[wiki/syntheses/企业数仓 Text-to-SQL Agent 落地规划|企业数仓 Text-to-SQL Agent 落地规划]] - 面向数仓 `text-to-SQL agent` 的分阶段落地方案
 - [[wiki/syntheses/AI-native 创业|AI-native 创业]] - 围绕 AI-native startup、创始人角色变化与公司构建方式的新支线
 - [[wiki/syntheses/nanochat 架构与学习路径|nanochat 架构与学习路径]] - nanochat 的分层架构、代码阅读顺序、四周学习计划与实践练习

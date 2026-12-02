@@ -296,3 +296,48 @@ tags:
 - 新建 [[wiki/sources/2026-11-21 Claude 记忆官方文档整理]]，标注引用占位符、组织默认开关更新及历史版本保留边界。
 - 更新 [[wiki/concepts/上下文工程]]，补充规则/经验分工、读写治理与记忆污染风险，并关联既有 LLM Wiki 和自演化风险页面。
 - 更新 `wiki/index.md`；保留工作区原有的无关修改。
+
+## [2026-12-02] ingest | Claude Code 团队如何做代码评审
+
+- 归档九页 PDF，记录 X 改写版与三人合著原文的关系。[[wiki/sources/2026-10-26 Addy Osmani - Claude Code 团队如何做代码评审]]
+- 将按风险审批和发布恢复补入 [[wiki/concepts/软件工程]]，将基于真实事故、干净 PR 与复审轮数的评测补入 [[wiki/concepts/AI评估]]，同步更新目录。
+
+## [2026-12-02] ingest | Dan Koe 的 HUMAN 3.0 个人发展地图
+
+- 归档 14 页 PDF。[[wiki/sources/2026-02-17 Dan Koe - HUMAN 3.0 个人发展地图|来源笔记]]按页码整理作者论述、评分图和职业案例。
+- 新建[[wiki/concepts/HUMAN 3.0 个人发展模型|模型术语页]]，将知识、经验与技能的区分关联到[[wiki/concepts/个人知识库]]，并更新目录。
+
+## [2026-12-02] ingest | 智能体协作中的批判性思考
+
+- 归档 Addy Osmani 的七页 PDF；[[wiki/sources/2026-11-03 Addy Osmani - 当智能体承担工作时如何保持批判性思考|来源笔记]]整理认知让渡、验证边界与日常练习，将审阅者如何自证理解补入 [[wiki/concepts/软件工程]]，并更新目录。
+
+## [2026-12-02] ingest | 五页读懂 AI 工程
+
+- 归档 Vineer 的五页图解；[[wiki/sources/2026-11-29 Vineer - 五页读懂 AI 工程|来源笔记]]逐页解释模型、检索、智能体、评估与部署，并以指标口径问答串联排错步骤。将检索和生成的分段诊断补入 [[wiki/concepts/AI评估]]，同步更新目录。
+
+## [2026-12-02] ingest | 如何培养自己的批判性思维
+
+- 归档六页 PDF，建立[[wiki/sources/2026-05-11 Mr Panda - 如何培养自己的批判性思维|来源笔记]]，标注教育与训练效果等未经核实的概括；新建[[wiki/concepts/批判性思维|概念页]]，连接智能体协作中的判断责任，更新目录。
+
+## [2026-12-02] ingest | Agent 幻觉怎么减少
+
+- 归档十页 PDF，[[wiki/sources/2026-11-11 码良 - Agent 幻觉怎么减少|来源笔记]]整理五类错误、查数流程、工具门禁和评测方法；更新 [[wiki/concepts/工具]]、[[wiki/concepts/AI评估]] 与目录。
+
+## [2026-12-02] ingest | 歸藏的 Skill 实践复盘
+
+- 原样归档 25 页图文 PDF。[[wiki/sources/2026-06-12 歸藏 - 做了些爆款 Skills 以后，我对 Skills 的看法|来源笔记]]梳理案例、目录设计、评测与分发，区分作者经验、格式规范和数仓推演。
+- 新建 [[wiki/concepts/智能体技能（Agent Skill）|智能体技能]] 与 [[wiki/entities/歸藏|歸藏]]。更新 [[wiki/concepts/上下文工程]]、[[wiki/syntheses/agent 工程地图]] 和 [[wiki/syntheses/企业数仓 Text-to-SQL Agent 落地清单]]，并更新目录。
+
+## [2026-12-02] review | 智能体协作中的批判性思考
+
+- 核对用户提供的 PDF 与已有归档逐字节一致，逐页复核既有[[wiki/sources/2026-11-03 Addy Osmani - 当智能体承担工作时如何保持批判性思考|来源笔记]]，补充概念归属和数仓应用推演，更新目录。推演尚未经过实际数仓验证。
+
+## [2026-12-02] ingest | AI 时代如何成为顶级程序员
+
+- 原样归档五页 PDF；[[wiki/sources/2026-04-19 Mr Panda - AI 时代如何成为顶级程序员|来源笔记]]整理三层框架、具体取舍和五项练习，标明效率倍数和职业预测缺少文内实证。
+- 补充 [[wiki/concepts/软件工程]]，联系智能体技能与批判性思考，更新目录。
+
+## [2026-12-02] ingest | Agent 是如何记住东西
+
+- 原样归档 14 页 PDF。[[wiki/sources/2026-05-13 铁锤人 - AI Agent 是如何记住东西|来源笔记]]详述记忆分类、抽取、更新、检索、案例到技能，以及文章的产品与评测快照。
+- 核对 OpenClaw 和 EverOS 官方资料，标明产品演进、图中分类数量歧义和基准可比性限制；建立 [[wiki/concepts/智能体记忆]]，更新 [[wiki/concepts/上下文工程]]、[[wiki/concepts/智能体技能（Agent Skill）]] 和目录。

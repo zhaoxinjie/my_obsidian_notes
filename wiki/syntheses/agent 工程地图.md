@@ -2,8 +2,8 @@
 type: synthesis
 status: active
 created: 2026-04-21
-updated: 2026-07-09
-source_count: 14
+updated: 2026-12-02
+source_count: 15
 tags:
   - synthesis
   - agent
@@ -60,6 +60,8 @@ tags:
 - 长期记忆如何在 recency、importance、relevance 之间权衡
 
 如果一篇文章主要在讨论“信息怎么进入模型工作记忆”，通常属于这一层。
+
+[[wiki/concepts/智能体技能（Agent Skill）|智能体技能]]是跨层的能力包。触发描述和按需加载属于信息流，流程和脚本组织工具使用，运行框架负责权限、状态和执行。评估时分别看该不该加载、过程是否走对、产物是否可交付。实践来源见 [[wiki/sources/2026-06-12 歸藏 - 做了些爆款 Skills 以后，我对 Skills 的看法|歸藏的 Skill 实践复盘]]。
 
 ## 3. 行动接口层（tools）
 这一层讨论：agent 如何通过工具与外部世界互动，以及工具应该怎么被设计成适合 agent 使用。

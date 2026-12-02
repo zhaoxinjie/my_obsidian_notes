@@ -2,8 +2,8 @@
 type: concept
 status: active
 created: 2026-04-21
-updated: 2026-07-09
-source_count: 7
+updated: 2026-12-02
+source_count: 10
 tags:
   - concept
   - evaluation
@@ -302,6 +302,10 @@ Self-Harness 提供了一个很实用的评估套路：
 
 如果 eval 只奖励短期通过率，agent 会自然学会“把这次做完”，但不一定学会“让系统长期更健康”。
 
+### 13. 评估代码评审器的漏检、误报与复审轮数
+
+把事故对应的 PR、修复或回退配成一组，由模块负责人标明缺陷位置，用来测试评审器能否重现有效发现。另取已知干净的 PR，检查建议是否会诱发错误修改。在线上记录作者如何处置评论，并跟踪从初审到通过的轮数。三种信号回答不同的问题：能否发现真错、是否干扰正确实现、修复循环能否结束。[[wiki/sources/2026-10-26 Addy Osmani - Claude Code 团队如何做代码评审|Claude Code 团队的评审器案例]]
+
 ## 一套够用的最小落地方案（minimum viable eval stack）
 如果现在就要开始做，而不是写完整平台，我建议从这个最小组合开始：
 
@@ -415,12 +419,21 @@ API-Bank 的三级能力可以作为工具评估的基础框架：
 - 它和 [[wiki/concepts/工具|工具（tool）]]、[[wiki/concepts/上下文工程|上下文工程（context engineering）]]、[[wiki/concepts/harness工程|harness工程]] 一样都强调 evaluation-driven，但这里评估对象更广，既包括 AI 系统，也包括 AI 时代的人类能力（both AI systems and human capability in an AI-shaped environment）。
 - 它也与更广义的智能体系统（agent systems）相关，因为 agent 能力提升会直接改变什么样的评估还能保有区分度（agent progress changes what kinds of evaluations still work）。
 
+## 知识问答的两段诊断
+
+对同一批真实问题保留预期来源，先只运行检索，记录前 k 个候选里是否有足以作答的片段；再手动提供正确片段，只评生成是否准确回答、是否忠实引用。前项失败而后项成功，应优先改切块、召回或重排；两项都成功但端到端失败，应回放实际传给模型的上下文。检查引用目标存在是代码能完成的事，判断原文是否支持结论则是另一项评估。参见 [[wiki/sources/2026-11-29 Vineer - 五页读懂 AI 工程|Vineer 的 RAG 与评估图解]]。
+
+对查数智能体还应纳入无数据、多口径和未知指标问题，分别统计答对、答错、正确拒答及误拒；固定输入多次运行时追踪工具调用、参数及结果，而不只比较最终文案。以人工标注样本校准语义评审模型，并分别观察其误报与漏报。[[wiki/sources/2026-11-11 码良 - Agent 幻觉怎么减少|查数幻觉治理实例]]
+
 ## 对知识库场景的启发
 - 以后如果你想评估“这个知识库 agent 是否真的有用”，不能只看它写得像不像（do not judge it only by whether the output sounds good）
 - 更该看它是否更稳定、是否更少幻觉、是否更会找对资料、是否更会持续更新（look at stability, hallucination rate, retrieval quality, and maintenance quality）
 - 也就是说，知识库 agent 的评估不应只看输出文本，而应看整个维护过程的质量（evaluate the maintenance process, not just the final prose）
 
 ## 相关来源
+- [[wiki/sources/2026-11-11 码良 - Agent 幻觉怎么减少]]
+- [[wiki/sources/2026-11-29 Vineer - 五页读懂 AI 工程]]
+- [[wiki/sources/2026-10-26 Addy Osmani - Claude Code 团队如何做代码评审]]
 - [[wiki/sources/2026-04-21 Anthropic Engineering - Designing AI-Resistant Technical Evaluations|2026-04-21 Anthropic Engineering - Designing AI-Resistant Technical Evaluations]]
 - [[wiki/sources/2026-04-22 Anthropic Engineering - Demystifying Evals for AI Agents|2026-04-22 Anthropic Engineering - Demystifying Evals for AI Agents]]
 - [[wiki/sources/2026-06-02 Claude - A Harness for Every Task Dynamic Workflows in Claude Code|2026-06-02 Claude - A Harness for Every Task Dynamic Workflows in Claude Code]]

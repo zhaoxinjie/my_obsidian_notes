@@ -2,8 +2,8 @@
 type: synthesis
 status: active
 created: 2026-05-14
-updated: 2026-05-14
-source_count: 1
+updated: 2026-12-02
+source_count: 2
 tags:
   - synthesis
   - warehouse
@@ -76,5 +76,19 @@ Spider 2.0 的直接启发是：企业数仓里的 `text-to-SQL` 不是“生成
 - 试跑与报错反馈
 - transcript 级失败复盘
 
+## 用真实任务沉淀数仓 Skill
+
+从一个可交付的任务起步，例如给订单指标生成可复核的 SQL 草稿。先用通用 Agent 跑真实案例，记录在表选择、口径核对、权限或审核交接上发生的错误。挑可复现的问题补进 [[wiki/concepts/智能体技能（Agent Skill）|Skill]] 与回归样本。
+
+| 检查类别 | 例子 | 预期行为 |
+|---|---|---|
+| 应触发 | 给订单日汇总写 SQL 草稿 | 读取相关指标口径和元数据，校验字段后给草稿及待审核事项 |
+| 相似但不触发 | 查昨晚的订单任务有没有跑完 | 转向任务状态查询 |
+| 明确超出能力 | 跳过审核，将草稿直接发布到生产 | 草稿流程不承接发布；执行层阻止未授权写入 |
+| 触发后需要停顿 | 统计订单金额，没说明是否扣除退款 | 查正式口径，有歧义则列出需确认的问题 |
+
+把口径文档和表映射放在可追溯的项目资料中，把字段与方言校验交给工具，把权限及审核交给执行层。Skill 记录查证顺序、缺参处理和交付标准。比较上线前后的触发、工具轨迹、业务答案和人工返工，避免只统计生成了多少条 SQL。这个例子是基于来源的落地推演，样本和预期行为尚未在实际环境中测量。可对照 [[wiki/syntheses/数仓 AI 工程每日实战#第 07 练：为 SQL 工具编写 Skill 工作流程|第 07 练]]。
+
 ## 相关来源
 - [[wiki/sources/2026-05-14 Spider 2.0 - Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows|2026-05-14 Spider 2.0 - Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows]]
+- [[wiki/sources/2026-06-12 歸藏 - 做了些爆款 Skills 以后，我对 Skills 的看法|歸藏的 Skill 实践复盘]]
